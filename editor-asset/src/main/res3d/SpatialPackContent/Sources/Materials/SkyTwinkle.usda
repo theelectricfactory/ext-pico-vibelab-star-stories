@@ -1,0 +1,191 @@
+#usda 1.0
+(
+    defaultPrim = "Root"
+    metersPerUnit = 1
+)
+
+def Xform "Root"
+{
+    def Xform "SkyPivot"
+    {
+        def Xform "Sky"
+        {
+            def Xform "_materials"
+            {
+                def Material "SkyMaterial" (
+                    customData = {
+                        bool applyToneMapping = 1
+                        string blendingMode = "OPAQUE"
+                        string cullingMode = "NONE"
+                        bool depthTest = 1
+                        bool depthWrite = 1
+                        string materialType = "SHADER_GRAPH"
+                        float opacityThreshold = 0
+                        string shaderGraphGuid = "1d54832b-3996-4416-ac3d-916141ade238"
+                    }
+                )
+                {
+                    float inputs:StarThreshold = 0.35
+                    float inputs:TwinkleAmount = 0.6
+                    float inputs:TwinkleScale = 300
+                    float inputs:TwinkleSpeed = 1.5
+                    token outputs:mtlx:surface.connect = </Root/SkyPivot/Sky/_materials/SkyMaterial/UnlitSurface.outputs:out>
+                    token outputs:spatial:vertex
+                    float2 ui:nodegraph:subgraphOutputs:pos = (377.25, 102.75)
+
+                    def Shader "UV"
+                    {
+                        uniform token info:id = "ND_texcoord_vector2"
+                        float2 outputs:out
+                    }
+
+                    def Shader "StarMap"
+                    {
+                        uniform token info:id = "ND_image_color3"
+                        asset inputs:file = @../Models/starmap_8k.jpg@
+                        float2 inputs:texcoord.connect = </Root/SkyPivot/Sky/_materials/SkyMaterial/UV.outputs:out>
+                        color3f outputs:out
+                        custom float spatial:AnisotropyLevel = 1
+                        custom int spatial:Col = 1
+                        custom float spatial:CompressionQuality = 0
+                        custom token spatial:CubeMapMode = "Auto"
+                        custom bool spatial:GenerateMipmap = 1
+                        custom token spatial:MaxSize = "MaxSize_8192"
+                        custom token spatial:MipmapFilter = "Mitchell"
+                        custom token spatial:MipmapMode = "Default"
+                        custom token spatial:ResizeFilter = "Mitchell"
+                        custom int spatial:Row = 1
+                        custom token spatial:SourceColorSpace = "srgb_texture"
+                        custom token spatial:TargetColorSpace = "srgb_displayp3"
+                        custom token spatial:TextureFilterMode = "LINEAR_MIPMAP_NEAREST"
+                        custom token spatial:TextureFormat = "RGBA8"
+                        custom token spatial:TextureShape = "Texture2D"
+                        custom token spatial:TextureType = "Default"
+                        custom bool spatial:YFlip = 0
+                    }
+
+                    def Shader "StarVector"
+                    {
+                        uniform token info:id = "ND_convert_color3_vector3"
+                        color3f inputs:in.connect = </Root/SkyPivot/Sky/_materials/SkyMaterial/StarMap.outputs:out>
+                        float3 outputs:out
+                    }
+
+                    def Shader "Brightness"
+                    {
+                        uniform token info:id = "ND_dotproduct_vector3"
+                        float3 inputs:in1.connect = </Root/SkyPivot/Sky/_materials/SkyMaterial/StarVector.outputs:out>
+                        float3 inputs:in2 = (0.2126, 0.7152, 0.0722)
+                        float outputs:out
+                    }
+
+                    def Shader "ThresholdHigh"
+                    {
+                        uniform token info:id = "ND_add_float"
+                        float inputs:in1.connect = </Root/SkyPivot/Sky/_materials/SkyMaterial.inputs:StarThreshold>
+                        float inputs:in2 = 0.15
+                        float outputs:out
+                    }
+
+                    def Shader "StarMask"
+                    {
+                        uniform token info:id = "ND_smoothstep_float"
+                        float inputs:high.connect = </Root/SkyPivot/Sky/_materials/SkyMaterial/ThresholdHigh.outputs:out>
+                        float inputs:in.connect = </Root/SkyPivot/Sky/_materials/SkyMaterial/Brightness.outputs:out>
+                        float inputs:low.connect = </Root/SkyPivot/Sky/_materials/SkyMaterial.inputs:StarThreshold>
+                        float outputs:out
+                    }
+
+                    def Shader "Position"
+                    {
+                        uniform token info:id = "ND_position_vector3"
+                        string inputs:space = "object"
+                        float3 outputs:out
+                    }
+
+                    def Shader "ScaledPosition"
+                    {
+                        uniform token info:id = "ND_multiply_vector3FA"
+                        float3 inputs:in1.connect = </Root/SkyPivot/Sky/_materials/SkyMaterial/Position.outputs:out>
+                        float inputs:in2.connect = </Root/SkyPivot/Sky/_materials/SkyMaterial.inputs:TwinkleScale>
+                        float3 outputs:out
+                    }
+
+                    def Shader "Time"
+                    {
+                        uniform token info:id = "ND_time_float"
+                        float outputs:out
+                    }
+
+                    def Shader "Drift"
+                    {
+                        uniform token info:id = "ND_multiply_float"
+                        float inputs:in1.connect = </Root/SkyPivot/Sky/_materials/SkyMaterial/Time.outputs:out>
+                        float inputs:in2.connect = </Root/SkyPivot/Sky/_materials/SkyMaterial.inputs:TwinkleSpeed>
+                        float outputs:out
+                    }
+
+                    def Shader "NoisePosition"
+                    {
+                        uniform token info:id = "ND_add_vector3FA"
+                        float3 inputs:in1.connect = </Root/SkyPivot/Sky/_materials/SkyMaterial/ScaledPosition.outputs:out>
+                        float inputs:in2.connect = </Root/SkyPivot/Sky/_materials/SkyMaterial/Drift.outputs:out>
+                        float3 outputs:out
+                    }
+
+                    def Shader "Noise"
+                    {
+                        uniform token info:id = "ND_noise3d_float"
+                        float inputs:amplitude = 1
+                        float inputs:pivot = 0
+                        float3 inputs:position.connect = </Root/SkyPivot/Sky/_materials/SkyMaterial/NoisePosition.outputs:out>
+                        float outputs:out
+                    }
+
+                    def Shader "StarNoise"
+                    {
+                        uniform token info:id = "ND_multiply_float"
+                        float inputs:in1.connect = </Root/SkyPivot/Sky/_materials/SkyMaterial/Noise.outputs:out>
+                        float inputs:in2.connect = </Root/SkyPivot/Sky/_materials/SkyMaterial/StarMask.outputs:out>
+                        float outputs:out
+                    }
+
+                    def Shader "Twinkle"
+                    {
+                        uniform token info:id = "ND_multiply_float"
+                        float inputs:in1.connect = </Root/SkyPivot/Sky/_materials/SkyMaterial/StarNoise.outputs:out>
+                        float inputs:in2.connect = </Root/SkyPivot/Sky/_materials/SkyMaterial.inputs:TwinkleAmount>
+                        float outputs:out
+                    }
+
+                    def Shader "Flicker"
+                    {
+                        uniform token info:id = "ND_add_float"
+                        float inputs:in1 = 1
+                        float inputs:in2.connect = </Root/SkyPivot/Sky/_materials/SkyMaterial/Twinkle.outputs:out>
+                        float outputs:out
+                    }
+
+                    def Shader "TwinklingSky"
+                    {
+                        uniform token info:id = "ND_multiply_color3FA"
+                        color3f inputs:in1.connect = </Root/SkyPivot/Sky/_materials/SkyMaterial/StarMap.outputs:out>
+                        float inputs:in2.connect = </Root/SkyPivot/Sky/_materials/SkyMaterial/Flicker.outputs:out>
+                        color3f outputs:out
+                    }
+
+                    def Shader "UnlitSurface"
+                    {
+                        uniform token info:id = "ND__unlit_surfaceshader"
+                        color3f inputs:color.connect = </Root/SkyPivot/Sky/_materials/SkyMaterial/TwinklingSky.outputs:out>
+                        float inputs:opacity = 1
+                        token outputs:out
+                        float2 ui:nodegraph:node:pos = (93.5, 102.75)
+                        int ui:nodegraph:node:stackingOrder = 15
+                    }
+                }
+            }
+        }
+    }
+}
+

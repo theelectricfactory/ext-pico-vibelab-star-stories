@@ -1,0 +1,13 @@
+Star map
+
+File: editor-asset/src/main/res3d/SpatialPackContent/Sources/Models/starmap_8k.jpg (the sky sphere's
+texture)
+
+From the Deep Star Maps 2020, NASA/Goddard Space Flight Center Scientific Visualization Studio:
+https://svs.gsfc.nasa.gov/4851
+Gaia DR2: ESA/Gaia/DPAC.
+
+Converted from the published OpenEXR star map to an 8k image for the app.
+
+Credit line:
+Star map: NASA/Goddard Space Flight Center Scientific Visualization Studio. Gaia DR2: ESA/Gaia/DPAC.

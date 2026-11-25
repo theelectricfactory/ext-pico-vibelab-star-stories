@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:name=".platform.SpatialApplication"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_spatial_launcher"
+        android:label="@string/app_name"
+        android:localeConfig="@xml/locales_config"
+        android:roundIcon="@mipmap/ic_spatial_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SpatialApp"
+        tools:targetApi="31">
+
+        <activity
+            android:name=".platform.LaunchActivity"
+            android:exported="true"
+            android:theme="@style/Theme.SpatialApp">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+            <!-- The app opens in this Stage, its one container (Main.kt: DefaultStage). The sky and
+                 every panel live in it; closing it (the Leave panel) ends the app. -->
+
+            <!-- The Stage's id: SKY_STAGE_ID in StarStoriesStage.kt -->
+            <meta-data
+                android:name="pico.spatial.stage.id"
+                android:value="StarStoriesSky" />
+
+            <!-- "1": StageStyle.Mixed, opens over the user's room; the sky's dome then hides it -->
+            <meta-data
+                android:name="pico.spatial.stage.style"
+                android:value="1" />
+
+        </activity>
+    </application>
+
+</manifest>

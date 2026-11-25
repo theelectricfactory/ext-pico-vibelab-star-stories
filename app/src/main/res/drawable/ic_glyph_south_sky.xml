@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The sky option card's glyph: the southern sky. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="132dp"
+    android:height="88dp"
+    android:viewportWidth="132"
+    android:viewportHeight="88">
+    <path
+        android:pathData="M66 8.8V40.832M66 40.832V79.2M66 40.832L39.6 44M66 40.832L94.6 37.4"
+        android:strokeWidth="1.32"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeAlpha="0.4125"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="0.75"
+        android:pathData="M66 13.2C68.4301 13.2 70.4 11.2301 70.4 8.8C70.4 6.36995 68.4301 4.4 66 4.4C63.5699 4.4 61.6 6.36995 61.6 8.8C61.6 11.2301 63.5699 13.2 66 13.2Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="0.75"
+        android:pathData="M66 84.7C69.0376 84.7 71.5 82.2376 71.5 79.2C71.5 76.1624 69.0376 73.7 66 73.7C62.9624 73.7 60.5 76.1624 60.5 79.2C60.5 82.2376 62.9624 84.7 66 84.7Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="0.75"
+        android:pathData="M39.6 47.85C41.7263 47.85 43.45 46.1263 43.45 44C43.45 41.8737 41.7263 40.15 39.6 40.15C37.4737 40.15 35.75 41.8737 35.75 44C35.75 46.1263 37.4737 47.85 39.6 47.85Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="0.75"
+        android:pathData="M94.6 41.8C97.0301 41.8 99 39.8301 99 37.4C99 34.9699 97.0301 33 94.6 33C92.1699 33 90.2 34.9699 90.2 37.4C90.2 39.8301 92.1699 41.8 94.6 41.8Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="0.75"
+        android:pathData="M79.2 59.62C80.5365 59.62 81.62 58.5365 81.62 57.2C81.62 55.8635 80.5365 54.78 79.2 54.78C77.8635 54.78 76.78 55.8635 76.78 57.2C76.78 58.5365 77.8635 59.62 79.2 59.62Z" />
+</vector>

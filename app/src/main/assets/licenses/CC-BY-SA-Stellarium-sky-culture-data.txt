@@ -1,0 +1,16 @@
+Constellation illustration placement
+
+File: app/src/main/assets/sky/figure_art.json
+
+Where each constellation illustration sits on the sky (the three anchor stars of each picture) is
+derived from the data of Stellarium's "modern" sky culture, by the Stellarium contributors:
+https://github.com/Stellarium/stellarium/tree/master/skycultures/modern
+
+That data is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License
+(CC BY-SA 4.0): https://creativecommons.org/licenses/by-sa/4.0/
+Full legal code: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+Changes: each anchor's Hipparcos star number was replaced with that star's right ascension and
+declination. figure_art.json is shared under the same CC BY-SA 4.0 license.
+
+The illustrations themselves are covered in FAL-Stellarium-illustrations.txt.

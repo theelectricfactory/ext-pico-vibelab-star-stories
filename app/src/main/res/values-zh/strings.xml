@@ -1,0 +1,47 @@
+<resources>
+    <!-- Simplified Chinese. res/font/noto_*_sc.ttf are subsets of Noto Sans SC and Noto Serif SC
+         that carry only the characters these texts use: a new character needs them re-subset. -->
+
+    <!-- Welcome -->
+    <string name="welcome_question">你想探索哪片星空？</string>
+    <string name="welcome_subtitle">南北半球仰望的是不同的星空。</string>
+    <string name="sky_north">北半球</string>
+    <string name="sky_south">南半球</string>
+    <string name="sky_north_examples">大熊座、仙后座、天鹅座等</string>
+    <string name="sky_south_examples">南十字座、半人马座、船底座等</string>
+    <string name="explore">开始探索</string>
+
+    <!-- Constellation list -->
+    <string name="constellations">星座</string>
+    <string name="search_constellations">搜索星座</string>
+    <string name="no_match">没有与“%1$s”匹配的星座。</string>
+
+    <!-- Story and facts -->
+    <string name="region_northern">北天 · 星座</string>
+    <string name="region_equatorial">赤道带 · 星座</string>
+    <string name="region_southern">南天 · 星座</string>
+    <string name="show_me">带我去看</string>
+    <string name="meaning">故事</string>
+    <string name="did_you_know">你知道吗？</string>
+    <string name="key_stars">主要天体</string>
+    <string name="show_stars">显示标记</string>
+    <string name="hide_stars">隐藏标记</string>
+
+    <!-- Settings -->
+    <string name="settings">设置</string>
+    <string name="language">语言</string>
+    <string name="sound">声音</string>
+    <string name="music">音乐</string>
+    <string name="sound_effects">音效</string>
+    <string name="done">完成</string>
+
+    <!-- The guide star's hints -->
+    <string name="guide_follow_me">跟着我</string>
+    <string name="guide_drag_sky">拖动以旋转星空</string>
+
+    <!-- Leaving -->
+    <string name="leave">离开</string>
+    <string name="leave_question">要离开 Star Stories 吗？</string>
+    <string name="leave_explanation">星空将会关闭，本次体验也将结束。</string>
+    <string name="cancel">取消</string>
+</resources>

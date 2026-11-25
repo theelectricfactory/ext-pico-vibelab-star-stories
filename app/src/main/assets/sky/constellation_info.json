@@ -1,0 +1,970 @@
+[
+  {
+    "id": "And",
+    "epithet": "The Chained Princess",
+    "story": "Princess Andromeda was chained to a rock by the sea as an offering to the monster Cetus, to pay for her mother's boasting. The hero Perseus, flying home, saw her and set her free.",
+    "funFact": "The Andromeda Galaxy, 2.5 million light-years away, is the most distant thing most people can see with the naked eye.",
+    "keyStars": [
+      { "name": "Alpheratz", "note": "The princess's head, shared with Pegasus's Great Square", "tint": "blue" },
+      { "name": "Mirach", "note": "Red giant at her hip", "tint": "red" },
+      { "name": "Almach", "note": "Her foot, a gold-and-blue double star", "tint": "orange" }
+    ]
+  },
+  {
+    "id": "Ant",
+    "epithet": "The Air Pump",
+    "story": "There is no ancient myth here. In the 1750s the French astronomer Lacaille filled the southern sky with the instruments of his age, and named this faint group after the air pump, a marvel of the new science.",
+    "funFact": "It is one of the faintest constellations: its brightest star only just reaches magnitude 4.",
+    "keyStars": [
+      { "name": "Alpha Antliae", "note": "Orange giant, the brightest of a faint group", "tint": "orange" },
+      { "name": "Epsilon Antliae", "note": "Another orange giant, at the pump's base", "tint": "orange" },
+      { "name": "NGC 2997", "note": "A spiral galaxy seen almost face-on", "tint": "white" }
+    ]
+  },
+  {
+    "id": "Aps",
+    "epithet": "The Bird of Paradise",
+    "story": "Dutch navigators charted these stars in the 1590s and named them after the birds of paradise of New Guinea. Europeans had only seen skins without legs, so the name Apus means \"without feet\".",
+    "funFact": "It lies so close to the south celestial pole that, from the far south, it never sets.",
+    "keyStars": [
+      { "name": "Alpha Apodis", "note": "Orange giant, the bird's brightest star", "tint": "orange" },
+      { "name": "Gamma Apodis", "note": "Yellow giant at the bird's tail", "tint": "yellow" },
+      { "name": "Delta Apodis", "note": "A wide pair of red giants", "tint": "red" }
+    ]
+  },
+  {
+    "id": "Aqr",
+    "epithet": "The Water Bearer",
+    "story": "Aquarius is Ganymede, a Trojan youth so handsome that Zeus carried him to Olympus to serve as cupbearer to the gods. He pours an endless stream from his jar into the mouth of the Southern Fish.",
+    "funFact": "The Helix Nebula here is one of the closest shells of gas thrown off by a dying star, about 650 light-years away.",
+    "keyStars": [
+      { "name": "Sadalsuud", "note": "\"Luckiest of the lucky\", a yellow supergiant", "tint": "yellow" },
+      { "name": "Sadalmelik", "note": "\"Luck of the king\", another yellow supergiant", "tint": "yellow" },
+      { "name": "Skat", "note": "White star in the water bearer's leg", "tint": "white" }
+    ]
+  },
+  {
+    "id": "Aql",
+    "epithet": "The Eagle",
+    "story": "The eagle served Zeus, carrying his thunderbolts into battle. It was also the eagle that swooped down to fetch Ganymede and bring him to Olympus.",
+    "funFact": "Altair spins once every nine hours or so, so fast that it bulges at its equator. With Vega and Deneb it forms the Summer Triangle.",
+    "keyStars": [
+      { "name": "Altair", "note": "White star, one corner of the Summer Triangle", "tint": "white" },
+      { "name": "Tarazed", "note": "Orange giant just above Altair", "tint": "orange" },
+      { "name": "Alshain", "note": "Yellow star just below Altair", "tint": "yellow" }
+    ]
+  },
+  {
+    "id": "Ara",
+    "epithet": "The Altar",
+    "story": "Before their war against the Titans, the gods of Olympus swore loyalty to one another over this altar. After their victory, Zeus set it in the sky, where the Milky Way rises from it like smoke.",
+    "funFact": "Mu Arae, a star much like the Sun, has at least four known planets.",
+    "keyStars": [
+      { "name": "Beta Arae", "note": "Orange giant, the altar's brightest star", "tint": "orange" },
+      { "name": "Alpha Arae", "note": "Hot blue star, almost as bright", "tint": "blue" },
+      { "name": "Mu Arae", "note": "Sun-like star with four known planets", "tint": "yellow" }
+    ]
+  },
+  {
+    "id": "Ari",
+    "epithet": "The Ram",
+    "story": "This is the golden ram that flew two royal children, Phrixus and Helle, away from danger. Its golden fleece later hung in a sacred grove, until Jason and the Argonauts sailed out to win it.",
+    "funFact": "Two thousand years ago the Sun stood in Aries at the March equinox. That point is still called the First Point of Aries, though it now lies in Pisces.",
+    "keyStars": [
+      { "name": "Hamal", "note": "Orange giant, the ram's head", "tint": "orange" },
+      { "name": "Sheratan", "note": "White star at the ram's horn", "tint": "white" },
+      { "name": "Mesarthim", "note": "A pair of white stars, easy in a small telescope", "tint": "white" }
+    ]
+  },
+  {
+    "id": "Aur",
+    "epithet": "The Charioteer",
+    "story": "Auriga is often Erichthonius, a king of Athens said to have invented the four-horse chariot. He carries a she-goat and her kids, the goat that nursed baby Zeus.",
+    "funFact": "Capella, \"the little she-goat\", is really four stars: two yellow giants in a tight orbit and a distant pair of red dwarfs.",
+    "keyStars": [
+      { "name": "Capella", "note": "Two yellow giants that look like one star", "tint": "yellow" },
+      { "name": "Menkalinan", "note": "Two white stars that eclipse each other", "tint": "white" },
+      { "name": "Epsilon Aurigae", "note": "Hidden by a vast dark disc every 27 years", "tint": "white" }
+    ]
+  },
+  {
+    "id": "Boo",
+    "epithet": "The Herdsman",
+    "story": "Boötes drives the bears around the pole, forever following the Great Bear. Some say he is Arcas, son of Callisto, placed in the sky to stay beside his mother.",
+    "funFact": "Arcturus is the brightest star in the northern half of the sky. In 1933 its light was used to switch on the lights of the Chicago World's Fair.",
+    "keyStars": [
+      { "name": "Arcturus", "note": "Orange giant, the herdsman's knee", "tint": "orange" },
+      { "name": "Izar", "note": "\"The belt\", an orange-and-blue double", "tint": "orange" },
+      { "name": "Muphrid", "note": "Yellow star near Arcturus", "tint": "yellow" }
+    ]
+  },
+  {
+    "id": "Cae",
+    "epithet": "The Chisel",
+    "story": "Lacaille named this small group in the 1750s after the engraver's chisel, one of the many tools of art and science he set in the southern sky.",
+    "funFact": "It is one of the faintest constellations: none of its stars is brighter than magnitude 4.4.",
+    "keyStars": [
+      { "name": "Alpha Caeli", "note": "White star, the brightest in the chisel", "tint": "white" },
+      { "name": "Beta Caeli", "note": "White star at the blade's tip", "tint": "white" },
+      { "name": "Gamma Caeli", "note": "Orange giant with a faint companion", "tint": "orange" }
+    ]
+  },
+  {
+    "id": "Cam",
+    "epithet": "The Giraffe",
+    "story": "Petrus Plancius drew a giraffe here in 1612 to fill a large, dim stretch of the northern sky. Its Latin name means \"camel-leopard\", the old name for an animal with a camel's neck and a leopard's spots.",
+    "funFact": "Kemble's Cascade is a straight chain of about 20 stars that seems to tumble into a small star cluster.",
+    "keyStars": [
+      { "name": "Beta Camelopardalis", "note": "Yellow supergiant, the giraffe's brightest", "tint": "yellow" },
+      { "name": "Alpha Camelopardalis", "note": "Blue supergiant racing through space", "tint": "blue" },
+      { "name": "Kemble's Cascade", "note": "A line of stars like a waterfall", "tint": "white" }
+    ]
+  },
+  {
+    "id": "Cnc",
+    "epithet": "The Crab",
+    "story": "While Heracles fought the many-headed Hydra, Hera sent a giant crab to nip at his feet. He crushed it with a single step, and Hera placed it in the sky as a reward for its loyalty.",
+    "funFact": "The Beehive Cluster looks like a misty patch to the eye. Galileo's telescope showed that it is made of stars.",
+    "keyStars": [
+      { "name": "Beehive Cluster", "note": "Hundreds of stars, a misty patch to the eye", "tint": "white" },
+      { "name": "Tarf", "note": "Orange giant, the crab's brightest star", "tint": "orange" },
+      { "name": "Acubens", "note": "\"The claw\", a white star", "tint": "white" }
+    ]
+  },
+  {
+    "id": "CVn",
+    "epithet": "The Hunting Dogs",
+    "story": "These are Asterion and Chara, the hunting dogs that Boötes holds on a leash as he chases the bears around the pole. Hevelius drew them in 1687.",
+    "funFact": "The Whirlpool Galaxy was the first galaxy whose spiral shape anyone saw, through Lord Rosse's giant telescope in 1845.",
+    "keyStars": [
+      { "name": "Cor Caroli", "note": "\"Charles's heart\", named for an English king", "tint": "white" },
+      { "name": "La Superba", "note": "One of the reddest stars in the sky", "tint": "red" },
+      { "name": "Whirlpool Galaxy", "note": "A spiral galaxy tugging on a smaller one", "tint": "white" }
+    ]
+  },
+  {
+    "id": "CMa",
+    "epithet": "The Great Dog",
+    "story": "Canis Major is one of Orion's hunting dogs, following at his heels across the sky. Some tellings name him Laelaps, a dog so fast that no prey could ever escape him.",
+    "funFact": "In ancient Egypt, Sirius rising just before the Sun announced the yearly flooding of the Nile.",
+    "keyStars": [
+      { "name": "Sirius", "note": "The brightest star in the night sky", "tint": "blue" },
+      { "name": "Adhara", "note": "Blue giant at the dog's hind leg", "tint": "blue" },
+      { "name": "Wezen", "note": "Yellow-white supergiant, far brighter than the Sun", "tint": "yellow" }
+    ]
+  },
+  {
+    "id": "CMi",
+    "epithet": "The Little Dog",
+    "story": "The smaller of Orion's two hunting dogs, it trots ahead of the hunter. Others say it is Maera, the faithful dog that led her master's daughter to his grave.",
+    "funFact": "Procyon means \"before the dog\": it rises just ahead of Sirius, the Great Dog's star.",
+    "keyStars": [
+      { "name": "Procyon", "note": "Yellow-white star, one of the nearest bright stars", "tint": "white" },
+      { "name": "Gomeisa", "note": "Blue-white star at the dog's neck", "tint": "blue" },
+      { "name": "Procyon B", "note": "A tiny white dwarf hidden in Procyon's glare", "tint": "white" }
+    ]
+  },
+  {
+    "id": "Cap",
+    "epithet": "The Sea Goat",
+    "story": "Fleeing the monster Typhon, the god Pan leapt into the Nile and tried to change into a fish. Only the half under water changed, so he became a goat above and a fish below.",
+    "funFact": "It is one of the oldest constellations, already pictured as a goat-fish in Babylon more than 3,000 years ago.",
+    "keyStars": [
+      { "name": "Deneb Algedi", "note": "White star in the tail, the brightest", "tint": "white" },
+      { "name": "Dabih", "note": "Orange giant at the horn", "tint": "orange" },
+      { "name": "Algedi", "note": "A pair of yellow stars the eye can split", "tint": "yellow" }
+    ]
+  },
+  {
+    "id": "Car",
+    "epithet": "The Keel",
+    "story": "Carina is the keel of the Argo, the ship of Jason and the Argonauts. The ship was once one huge constellation until Lacaille split it into its keel, its stern and its sails.",
+    "funFact": "Eta Carinae is millions of times brighter than the Sun. In 1843 it flared to become the second-brightest star in the sky.",
+    "keyStars": [
+      { "name": "Canopus", "note": "Second-brightest star in the night sky", "tint": "white" },
+      { "name": "Eta Carinae", "note": "Unstable giant wrapped in its own cloud", "tint": "orange" },
+      { "name": "Miaplacidus", "note": "White star at the keel's end", "tint": "white" }
+    ]
+  },
+  {
+    "id": "Cas",
+    "epithet": "The Queen",
+    "story": "Queen Cassiopeia boasted that she was more beautiful than the sea nymphs. As punishment, Poseidon set her on a throne in the sky that circles the pole, so for half the year she hangs upside down.",
+    "funFact": "In 1572 Tycho Brahe saw a brilliant new star appear here. It was a supernova, and it helped prove that the heavens are not unchanging.",
+    "keyStars": [
+      { "name": "Schedar", "note": "Orange giant, the queen's brightest star", "tint": "orange" },
+      { "name": "Caph", "note": "White star at the western tip of the W", "tint": "white" },
+      { "name": "Gamma Cassiopeiae", "note": "Fast-spinning blue star that brightens and fades", "tint": "blue" }
+    ]
+  },
+  {
+    "id": "Cen",
+    "epithet": "The Centaur",
+    "story": "This is Chiron, the wisest of the centaurs, who taught heroes like Achilles. Struck by a poisoned arrow, he gave up his immortality and was honoured with a place among the stars.",
+    "funFact": "Alpha Centauri is the closest star system to the Sun, only about 4.4 light-years away.",
+    "keyStars": [
+      { "name": "Alpha Centauri", "note": "The Sun's nearest neighbours, a golden pair", "tint": "yellow" },
+      { "name": "Hadar", "note": "Blue giant, one of the two Pointers to the Cross", "tint": "blue" },
+      { "name": "Omega Centauri", "note": "A ball of millions of stars, the largest of its kind", "tint": "white" }
+    ]
+  },
+  {
+    "id": "Cep",
+    "epithet": "The King",
+    "story": "Cepheus was king of Ethiopia, husband of Cassiopeia and father of Andromeda. When his family was placed among the stars, he was set beside them.",
+    "funFact": "Delta Cephei swells and shrinks every 5.4 days. Stars like it, called Cepheids, are how astronomers measure the distance to other galaxies.",
+    "keyStars": [
+      { "name": "Alderamin", "note": "White star at the king's shoulder", "tint": "white" },
+      { "name": "Delta Cephei", "note": "Pulsing yellow star that changes every 5.4 days", "tint": "yellow" },
+      { "name": "Garnet Star", "note": "Deep red supergiant, among the largest known", "tint": "red" }
+    ]
+  },
+  {
+    "id": "Cet",
+    "epithet": "The Sea Monster",
+    "story": "Poseidon sent this monster to ravage the coast of Ethiopia, and only Andromeda's sacrifice could stop it. Perseus arrived in time and turned the beast to stone with Medusa's head.",
+    "funFact": "Mira, \"the wonderful\", brightens and fades over about 11 months, vanishing from view and returning. It was the first such star discovered.",
+    "keyStars": [
+      { "name": "Diphda", "note": "Orange giant, the monster's brightest star", "tint": "orange" },
+      { "name": "Menkar", "note": "Red giant in the monster's jaw", "tint": "red" },
+      { "name": "Mira", "note": "A red giant that fades and returns", "tint": "red" }
+    ]
+  },
+  {
+    "id": "Cha",
+    "epithet": "The Chameleon",
+    "story": "Dutch navigators named these faint southern stars in the 1590s after the chameleon, the lizard that changes its colour to match its surroundings.",
+    "funFact": "The Chamaeleon clouds here are a nursery where new stars are still being born, about 500 light-years away.",
+    "keyStars": [
+      { "name": "Alpha Chamaeleontis", "note": "White star, the chameleon's brightest", "tint": "white" },
+      { "name": "Gamma Chamaeleontis", "note": "Red giant in the lizard's body", "tint": "red" },
+      { "name": "Beta Chamaeleontis", "note": "Blue star at the tail", "tint": "blue" }
+    ]
+  },
+  {
+    "id": "Cir",
+    "epithet": "The Drawing Compass",
+    "story": "Lacaille named it in the 1750s after the drawing compass used by surveyors and mapmakers. It sits beside the Carpenter's Square, as if left on a workbench.",
+    "funFact": "The Circinus Galaxy, one of the nearest active galaxies, hides behind the Milky Way and was only noticed in 1977.",
+    "keyStars": [
+      { "name": "Alpha Circini", "note": "White star, the compass's brightest", "tint": "white" },
+      { "name": "Beta Circini", "note": "White star at the tip of one leg", "tint": "white" },
+      { "name": "Gamma Circini", "note": "Blue star at the tip of the other leg", "tint": "blue" }
+    ]
+  },
+  {
+    "id": "Col",
+    "epithet": "The Dove",
+    "story": "This is the dove that Noah sent from the ark, which returned with an olive branch. Plancius set it here in the 1590s, just south of Orion's hare.",
+    "funFact": "Mu Columbae is a runaway star: a close encounter about 2.5 million years ago flung it out of a cluster near the Orion Nebula.",
+    "keyStars": [
+      { "name": "Phact", "note": "Blue-white star, the dove's brightest", "tint": "blue" },
+      { "name": "Wazn", "note": "Orange giant on the dove's back", "tint": "orange" },
+      { "name": "Mu Columbae", "note": "A hot blue runaway star", "tint": "blue" }
+    ]
+  },
+  {
+    "id": "Com",
+    "epithet": "Berenice's Hair",
+    "story": "Queen Berenice of Egypt vowed to cut off her long hair if her husband came home safe from war. When the offering vanished from the temple, the royal astronomer said the gods had placed it among the stars.",
+    "funFact": "Look here and you are looking out of the Milky Way: thousands of distant galaxies lie in this direction.",
+    "keyStars": [
+      { "name": "Beta Comae Berenices", "note": "A Sun-like star, the brightest here", "tint": "yellow" },
+      { "name": "Diadem", "note": "A white double star, the queen's jewel", "tint": "white" },
+      { "name": "Coma Star Cluster", "note": "A loose spray of stars, the hair itself", "tint": "white" }
+    ]
+  },
+  {
+    "id": "CrA",
+    "epithet": "The Southern Crown",
+    "story": "A wreath of stars at the feet of the Archer. Some say Dionysus placed it in the sky to honour his mother, Semele, after he brought her back from the underworld.",
+    "funFact": "The Corona Australis cloud is one of the closest places where stars are being born, about 430 light-years away.",
+    "keyStars": [
+      { "name": "Meridiana", "note": "White star, the crown's brightest", "tint": "white" },
+      { "name": "Beta Coronae Australis", "note": "Orange giant on the crown's rim", "tint": "orange" },
+      { "name": "Gamma Coronae Australis", "note": "A pair of yellow-white stars", "tint": "yellow" }
+    ]
+  },
+  {
+    "id": "CrB",
+    "epithet": "The Northern Crown",
+    "story": "Dionysus gave the princess Ariadne a jewelled crown when he married her, after Theseus abandoned her on the island of Naxos. He later threw it into the sky to shine forever.",
+    "funFact": "T Coronae Borealis is a recurring nova: in 1866 and 1946 it flared to match the crown's brightest star for a few days.",
+    "keyStars": [
+      { "name": "Alphecca", "note": "\"The bright one\", the crown's central jewel", "tint": "white" },
+      { "name": "Nusakan", "note": "White star with a strange mix of metals", "tint": "white" },
+      { "name": "T Coronae Borealis", "note": "A red giant that blazes up every few decades", "tint": "red" }
+    ]
+  },
+  {
+    "id": "Crv",
+    "epithet": "The Crow",
+    "story": "Apollo sent a crow to fetch water in his cup, but it stopped to eat figs and returned blaming a water snake. Apollo saw through the lie and set crow, cup and snake in the sky, the crow forever kept from the cup.",
+    "funFact": "The Antennae Galaxies, at its edge, are two galaxies in collision, flinging out long tails of stars.",
+    "keyStars": [
+      { "name": "Gienah", "note": "Blue-white star, the crow's brightest", "tint": "blue" },
+      { "name": "Kraz", "note": "Yellow giant at the crow's foot", "tint": "yellow" },
+      { "name": "Algorab", "note": "White star with a faint companion", "tint": "white" }
+    ]
+  },
+  {
+    "id": "Crt",
+    "epithet": "The Cup",
+    "story": "This is Apollo's cup, which the lying crow failed to fill. It sits on the back of Hydra, just out of the crow's reach.",
+    "funFact": "Crater, Corvus and Hydra are pictured together: the cup and the crow ride on the water snake's back.",
+    "keyStars": [
+      { "name": "Labrum", "note": "Orange giant, the cup's brightest", "tint": "orange" },
+      { "name": "Alkes", "note": "Orange giant at the cup's base", "tint": "orange" },
+      { "name": "Gamma Crateris", "note": "White star in the bowl", "tint": "white" }
+    ]
+  },
+  {
+    "id": "Cru",
+    "epithet": "The Southern Cross",
+    "story": "Once seen as part of the Centaur, the cross was named on its own by sailors exploring the southern seas, who used it to find south. Today it shines on the flags of several nations.",
+    "funFact": "It is the smallest of the 88 constellations. Extend its long arm about four and a half times and you reach the south celestial pole.",
+    "keyStars": [
+      { "name": "Acrux", "note": "Blue-white star at the foot of the cross", "tint": "blue" },
+      { "name": "Gacrux", "note": "Red giant at the top", "tint": "red" },
+      { "name": "Mimosa", "note": "Blue giant at the end of one arm", "tint": "blue" }
+    ]
+  },
+  {
+    "id": "Cyg",
+    "epithet": "The Swan",
+    "story": "Zeus is said to have taken the form of a swan to visit Queen Leda of Sparta. The swan flies with its wings spread wide along the Milky Way, its long neck reaching toward the south.",
+    "funFact": "Its brightest stars also form the Northern Cross, which lies right on the Milky Way and is easy to spot on summer nights.",
+    "keyStars": [
+      { "name": "Deneb", "note": "The swan's tail, one of the most luminous stars we can see", "tint": "white" },
+      { "name": "Albireo", "note": "The beak, a gold-and-blue double in a telescope", "tint": "yellow" },
+      { "name": "Sadr", "note": "The swan's heart, at the centre of the cross", "tint": "yellow" }
+    ]
+  },
+  {
+    "id": "Del",
+    "epithet": "The Dolphin",
+    "story": "When the sea nymph Amphitrite hid from Poseidon, he sent a dolphin to find her. It persuaded her to return and marry him, and the grateful god set it among the stars.",
+    "funFact": "Two of its stars, Sualocin and Rotanev, spell Nicolaus Venator backwards: an astronomer's assistant slipped his own name into a star catalogue.",
+    "keyStars": [
+      { "name": "Rotanev", "note": "White star, the dolphin's brightest", "tint": "white" },
+      { "name": "Sualocin", "note": "Blue-white star at the dolphin's head", "tint": "blue" },
+      { "name": "Gamma Delphini", "note": "A gold-and-yellow double star", "tint": "orange" }
+    ]
+  },
+  {
+    "id": "Dor",
+    "epithet": "The Swordfish",
+    "story": "Dutch navigators named it in the 1590s after the dorado, the fast fish of tropical seas that hunts flying fish. In the sky it chases the Flying Fish too.",
+    "funFact": "It holds most of the Large Magellanic Cloud, a small galaxy orbiting ours, and the giant Tarantula Nebula within it.",
+    "keyStars": [
+      { "name": "Alpha Doradus", "note": "Blue-white star, the swordfish's brightest", "tint": "white" },
+      { "name": "Beta Doradus", "note": "Yellow star that pulses every 10 days", "tint": "yellow" },
+      { "name": "Tarantula Nebula", "note": "The brightest star nursery among our neighbours", "tint": "red" }
+    ]
+  },
+  {
+    "id": "Dra",
+    "epithet": "The Dragon",
+    "story": "Draco is Ladon, the dragon that guarded the golden apples of the Hesperides. Heracles slew it as one of his labours, and Hera placed it in the sky, coiled around the pole.",
+    "funFact": "Thuban was the North Star when the pyramids of Giza were built, some 4,500 years ago.",
+    "keyStars": [
+      { "name": "Eltanin", "note": "Orange giant, the dragon's eye", "tint": "orange" },
+      { "name": "Thuban", "note": "White star, the pole star of ancient Egypt", "tint": "white" },
+      { "name": "Rastaban", "note": "Yellow giant in the dragon's head", "tint": "yellow" }
+    ]
+  },
+  {
+    "id": "Equ",
+    "epithet": "The Little Horse",
+    "story": "Some say this is Celeris, the brother of Pegasus, given by Hermes to the hero Castor. Only its head peeks out, just ahead of the great winged horse.",
+    "funFact": "It is the second-smallest constellation. Only the Southern Cross is smaller.",
+    "keyStars": [
+      { "name": "Kitalpha", "note": "Yellow star, the little horse's brightest", "tint": "yellow" },
+      { "name": "Delta Equulei", "note": "Two white stars that orbit every 5.7 years", "tint": "white" },
+      { "name": "Gamma Equulei", "note": "White star at the horse's muzzle", "tint": "white" }
+    ]
+  },
+  {
+    "id": "Eri",
+    "epithet": "The River",
+    "story": "Phaethon, son of the Sun, borrowed his father's chariot and lost control of it, scorching the Earth. Zeus struck him down and he fell into the river Eridanus, where his sisters' tears turned to amber.",
+    "funFact": "Achernar spins so fast that it is about a third wider at its equator than from pole to pole.",
+    "keyStars": [
+      { "name": "Achernar", "note": "Blue star at the river's mouth", "tint": "blue" },
+      { "name": "Cursa", "note": "White star at the river's source, by Orion", "tint": "white" },
+      { "name": "Epsilon Eridani", "note": "A nearby Sun-like star, only 10.5 light-years away", "tint": "orange" }
+    ]
+  },
+  {
+    "id": "For",
+    "epithet": "The Furnace",
+    "story": "Lacaille named it in the 1750s after the chemist's furnace, used to heat and test substances in the laboratories of his day.",
+    "funFact": "The Hubble Ultra Deep Field was taken here: a speck of sky that holds about 10,000 galaxies.",
+    "keyStars": [
+      { "name": "Dalim", "note": "Yellow-white star, the furnace's brightest", "tint": "yellow" },
+      { "name": "Beta Fornacis", "note": "Yellow giant beside it", "tint": "yellow" },
+      { "name": "Fornax Cluster", "note": "A crowd of galaxies 60 million light-years away", "tint": "white" }
+    ]
+  },
+  {
+    "id": "Gem",
+    "epithet": "The Twins",
+    "story": "Castor and Pollux were twin brothers, but only Pollux, son of Zeus, was immortal. When Castor died, Pollux begged to share his immortality, so Zeus placed them side by side in the sky.",
+    "funFact": "Every December the Geminid meteor shower appears to stream out of the twins, one of the best showers of the year.",
+    "keyStars": [
+      { "name": "Pollux", "note": "Orange giant, the immortal twin, with a planet", "tint": "orange" },
+      { "name": "Castor", "note": "White star that is really six stars", "tint": "white" },
+      { "name": "Alhena", "note": "White star at the twins' feet", "tint": "white" }
+    ]
+  },
+  {
+    "id": "Gru",
+    "epithet": "The Crane",
+    "story": "Dutch navigators named these stars in the 1590s after the crane, a long-necked wading bird. To earlier Arab astronomers they were the tail of the Southern Fish.",
+    "funFact": "Its brightest star, Alnair, takes its name from Arabic for \"the bright one\" of the fish's tail.",
+    "keyStars": [
+      { "name": "Alnair", "note": "Blue-white star, the crane's brightest", "tint": "blue" },
+      { "name": "Tiaki", "note": "Red giant, named from the Māori language", "tint": "red" },
+      { "name": "Delta Gruis", "note": "A wide pair: a yellow giant and a red giant", "tint": "yellow" }
+    ]
+  },
+  {
+    "id": "Her",
+    "epithet": "The Strongman",
+    "story": "Heracles, the strongest of the Greek heroes, kneels with one foot on the head of the dragon he defeated. He is upside down in the sky, as if still in the middle of his twelve labours.",
+    "funFact": "The Great Cluster in Hercules is a ball of hundreds of thousands of stars. In 1974 a radio message was beamed toward it from Earth.",
+    "keyStars": [
+      { "name": "Kornephoros", "note": "Yellow giant, the hero's brightest star", "tint": "yellow" },
+      { "name": "Rasalgethi", "note": "Red supergiant at the hero's head", "tint": "red" },
+      { "name": "Great Hercules Cluster", "note": "Hundreds of thousands of stars in a ball", "tint": "white" }
+    ]
+  },
+  {
+    "id": "Hor",
+    "epithet": "The Pendulum Clock",
+    "story": "Lacaille named it in the 1750s to honour the pendulum clock, invented by Christiaan Huygens, which let astronomers time the stars precisely.",
+    "funFact": "R Horologii is a red giant that rises and falls in brightness over about 400 days, like a slow pendulum.",
+    "keyStars": [
+      { "name": "Alpha Horologii", "note": "Orange giant, the clock's brightest", "tint": "orange" },
+      { "name": "R Horologii", "note": "Red giant with a 400-day swing", "tint": "red" },
+      { "name": "Beta Horologii", "note": "White star at the pendulum's tip", "tint": "white" }
+    ]
+  },
+  {
+    "id": "Hya",
+    "epithet": "The Water Snake",
+    "story": "Hydra is the many-headed serpent of Lerna: cut off one head and two grew back. Heracles finally defeated it as his second labour, burning each neck as he went.",
+    "funFact": "It is the largest of the 88 constellations. Its full length takes about six hours to rise above the horizon.",
+    "keyStars": [
+      { "name": "Alphard", "note": "\"The solitary one\", an orange giant", "tint": "orange" },
+      { "name": "Gamma Hydrae", "note": "Yellow giant near the snake's tail", "tint": "yellow" },
+      { "name": "Ghost of Jupiter", "note": "A dying star's glowing shell", "tint": "blue" }
+    ]
+  },
+  {
+    "id": "Hyi",
+    "epithet": "The Little Water Snake",
+    "story": "Dutch navigators named it in the 1590s, a smaller southern partner for the great Hydra. It winds between the two Magellanic Clouds.",
+    "funFact": "Beta Hydri is an older version of our Sun, 24 light-years away: it shows what the Sun may look like in a few billion years.",
+    "keyStars": [
+      { "name": "Beta Hydri", "note": "An older Sun-like star", "tint": "yellow" },
+      { "name": "Alpha Hydri", "note": "White star at the snake's head", "tint": "white" },
+      { "name": "Gamma Hydri", "note": "Red giant at the tail", "tint": "red" }
+    ]
+  },
+  {
+    "id": "Ind",
+    "epithet": "The Indian",
+    "story": "Dutch navigators named it in the 1590s for the native peoples they met on their voyages, pictured holding arrows and a spear.",
+    "funFact": "Epsilon Indi, 12 light-years away, is a Sun-like star with a giant planet and a pair of brown dwarfs.",
+    "keyStars": [
+      { "name": "The Persian", "note": "Orange giant, the brightest star here", "tint": "orange" },
+      { "name": "Epsilon Indi", "note": "Nearby star with a giant planet", "tint": "orange" },
+      { "name": "Beta Indi", "note": "Orange giant at the figure's head", "tint": "orange" }
+    ]
+  },
+  {
+    "id": "Lac",
+    "epithet": "The Lizard",
+    "story": "Hevelius created it in 1687 to fill a small gap between the Swan and Andromeda. Its zigzag of faint stars suits a lizard scurrying through the Milky Way.",
+    "funFact": "BL Lacertae was taken for a variable star until it turned out to be the blazing core of a distant galaxy.",
+    "keyStars": [
+      { "name": "Alpha Lacertae", "note": "White star, the lizard's brightest", "tint": "white" },
+      { "name": "Beta Lacertae", "note": "Yellow giant at the lizard's head", "tint": "yellow" },
+      { "name": "BL Lacertae", "note": "A galaxy's core disguised as a star", "tint": "white" }
+    ]
+  },
+  {
+    "id": "Leo",
+    "epithet": "The Lion",
+    "story": "Leo is the Nemean Lion, a beast whose hide no weapon could pierce. Heracles defeated it with his bare hands as the first of his twelve labours, then wore its skin as armour.",
+    "funFact": "Every November the Leonid meteor shower appears to rain from the lion's head.",
+    "keyStars": [
+      { "name": "Regulus", "note": "The lion's heart, spinning so fast it bulges", "tint": "blue" },
+      { "name": "Denebola", "note": "The tip of the lion's tail", "tint": "white" },
+      { "name": "Algieba", "note": "A golden double star in the mane", "tint": "yellow" }
+    ]
+  },
+  {
+    "id": "LMi",
+    "epithet": "The Little Lion",
+    "story": "Hevelius created it in 1687 from faint stars above the head of Leo, as if a cub were crouching beside the great lion.",
+    "funFact": "A Dutch schoolteacher volunteering online found a strange glowing cloud here in 2007, now known as Hanny's Voorwerp.",
+    "keyStars": [
+      { "name": "Praecipua", "note": "Orange giant, the little lion's brightest", "tint": "orange" },
+      { "name": "Beta Leonis Minoris", "note": "Yellow giant with a close companion", "tint": "yellow" },
+      { "name": "21 Leonis Minoris", "note": "White star at the cub's head", "tint": "white" }
+    ]
+  },
+  {
+    "id": "Lep",
+    "epithet": "The Hare",
+    "story": "The hare crouches at Orion's feet, forever chased by the hunter and his dogs. It is said that the goddess Artemis put it there, close to the hunter who loved to chase hares.",
+    "funFact": "Hind's Crimson Star is one of the reddest stars in the sky, like a drop of blood in a telescope.",
+    "keyStars": [
+      { "name": "Arneb", "note": "White supergiant, the hare's brightest", "tint": "white" },
+      { "name": "Nihal", "note": "Yellow giant on the hare's back", "tint": "yellow" },
+      { "name": "Hind's Crimson Star", "note": "A deep red giant", "tint": "red" }
+    ]
+  },
+  {
+    "id": "Lib",
+    "epithet": "The Scales",
+    "story": "These are the scales of justice, held by the goddess Astraea in the nearby Maiden. Long before, these same stars were the claws of the Scorpion.",
+    "funFact": "Its two brightest stars are still called Zubenelgenubi and Zubeneschamali: Arabic for the southern and northern claw.",
+    "keyStars": [
+      { "name": "Zubeneschamali", "note": "\"Northern claw\", a blue-white star", "tint": "blue" },
+      { "name": "Zubenelgenubi", "note": "\"Southern claw\", a wide white double", "tint": "white" },
+      { "name": "Brachium", "note": "Red giant on the scales' beam", "tint": "red" }
+    ]
+  },
+  {
+    "id": "Lup",
+    "epithet": "The Wolf",
+    "story": "To the Greeks this was a wild animal speared by the Centaur, carried as an offering to the Altar. Later astronomers named it the wolf.",
+    "funFact": "In 1006 a supernova here became the brightest in recorded history, bright enough to cast shadows at night.",
+    "keyStars": [
+      { "name": "Alpha Lupi", "note": "Hot blue giant, the wolf's brightest", "tint": "blue" },
+      { "name": "Beta Lupi", "note": "Blue giant in the wolf's body", "tint": "blue" },
+      { "name": "Gamma Lupi", "note": "A pair of blue stars", "tint": "blue" }
+    ]
+  },
+  {
+    "id": "Lyn",
+    "epithet": "The Lynx",
+    "story": "Hevelius created it in 1687 from a long trail of faint stars. He joked that only someone with the eyes of a lynx could see it.",
+    "funFact": "Its \"Intergalactic Wanderer\" is a star cluster about 300,000 light-years away, farther than the Magellanic Clouds.",
+    "keyStars": [
+      { "name": "Alpha Lyncis", "note": "Red giant, the lynx's brightest", "tint": "red" },
+      { "name": "38 Lyncis", "note": "A white double star", "tint": "white" },
+      { "name": "Alsciaukat", "note": "Orange giant at the lynx's head", "tint": "orange" }
+    ]
+  },
+  {
+    "id": "Lyr",
+    "epithet": "The Lyre",
+    "story": "This is the lyre of Orpheus, whose music could charm animals, trees and even stones. After his death, the Muses placed his instrument among the stars.",
+    "funFact": "Because Earth's axis slowly wobbles, Vega was the North Star around 12,000 BC, and it will be again in about 12,000 years.",
+    "keyStars": [
+      { "name": "Vega", "note": "Brilliant blue-white star, one of the brightest in the sky", "tint": "blue" },
+      { "name": "Sheliak", "note": "A pair of stars that eclipse each other every 13 days", "tint": "white" },
+      { "name": "Epsilon Lyrae", "note": "The \"Double Double\": two pairs of stars", "tint": "white" }
+    ]
+  },
+  {
+    "id": "Men",
+    "epithet": "The Table Mountain",
+    "story": "Lacaille named it after Table Mountain, above Cape Town, where he mapped the southern stars in the 1750s. Part of the Large Magellanic Cloud drifts over it, like the cloud that covers the real mountain.",
+    "funFact": "It is the faintest constellation of all: its brightest star is barely visible to the naked eye.",
+    "keyStars": [
+      { "name": "Alpha Mensae", "note": "A Sun-like star, the brightest here", "tint": "yellow" },
+      { "name": "Gamma Mensae", "note": "Orange giant on the tabletop", "tint": "orange" },
+      { "name": "Beta Mensae", "note": "Yellow giant at the mountain's edge", "tint": "yellow" }
+    ]
+  },
+  {
+    "id": "Mic",
+    "epithet": "The Microscope",
+    "story": "Lacaille named it in the 1750s after the microscope, the instrument that had opened up the world of the very small.",
+    "funFact": "AU Microscopii is a young red dwarf, 32 light-years away, surrounded by a disc of dust where planets are forming.",
+    "keyStars": [
+      { "name": "Gamma Microscopii", "note": "Yellow giant, the microscope's brightest", "tint": "yellow" },
+      { "name": "Epsilon Microscopii", "note": "White star at the tube's end", "tint": "white" },
+      { "name": "AU Microscopii", "note": "Young red dwarf with planets", "tint": "red" }
+    ]
+  },
+  {
+    "id": "Mon",
+    "epithet": "The Unicorn",
+    "story": "Plancius set a unicorn here in 1612, filling the faint space between Orion and Hydra. It stands in the glow of the winter Milky Way.",
+    "funFact": "The Rosette Nebula here is a glowing rose of gas, five times wider than the full Moon.",
+    "keyStars": [
+      { "name": "Beta Monocerotis", "note": "Three blue stars, a famous telescope sight", "tint": "blue" },
+      { "name": "Alpha Monocerotis", "note": "Orange giant, the unicorn's head", "tint": "orange" },
+      { "name": "Rosette Nebula", "note": "A glowing rose of gas around young stars", "tint": "red" }
+    ]
+  },
+  {
+    "id": "Mus",
+    "epithet": "The Fly",
+    "story": "Dutch navigators named it in the 1590s. It was first drawn as a bee, and later became a fly buzzing just south of the Southern Cross.",
+    "funFact": "It sits next to the Coalsack, a dark cloud of dust that blots out the Milky Way beside the Cross.",
+    "keyStars": [
+      { "name": "Alpha Muscae", "note": "Blue star, the fly's brightest", "tint": "blue" },
+      { "name": "Beta Muscae", "note": "A pair of blue stars", "tint": "blue" },
+      { "name": "Gamma Muscae", "note": "Blue star at the fly's head", "tint": "blue" }
+    ]
+  },
+  {
+    "id": "Nor",
+    "epithet": "The Carpenter's Square",
+    "story": "Lacaille named it in the 1750s after the set square used by carpenters and builders. It sits beside the Compass, part of his southern workshop.",
+    "funFact": "It has no Alpha or Beta star: those ended up in Scorpius when the boundaries were redrawn.",
+    "keyStars": [
+      { "name": "Gamma Normae", "note": "Yellow giant, the square's brightest", "tint": "yellow" },
+      { "name": "Epsilon Normae", "note": "A blue double star", "tint": "blue" },
+      { "name": "NGC 6087", "note": "A cluster of young stars", "tint": "white" }
+    ]
+  },
+  {
+    "id": "Oct",
+    "epithet": "The Octant",
+    "story": "Lacaille named it in the 1750s after the octant, the navigator's instrument for measuring the height of stars at sea. It holds the south celestial pole.",
+    "funFact": "The south pole has no bright pole star. Sigma Octantis sits close to it, but is barely visible to the naked eye.",
+    "keyStars": [
+      { "name": "Nu Octantis", "note": "Orange giant, the octant's brightest", "tint": "orange" },
+      { "name": "Sigma Octantis", "note": "Faint white star near the south pole", "tint": "white" },
+      { "name": "Beta Octantis", "note": "White star at the octant's edge", "tint": "white" }
+    ]
+  },
+  {
+    "id": "Oph",
+    "epithet": "The Serpent Bearer",
+    "story": "Ophiuchus is Asclepius, a healer so skilled he could bring the dead back to life. Zeus struck him down to keep order, then honoured him in the sky, wrestling a great serpent.",
+    "funFact": "The Sun passes through Ophiuchus in early December, even though it is not one of the zodiac signs.",
+    "keyStars": [
+      { "name": "Rasalhague", "note": "White star, the healer's head", "tint": "white" },
+      { "name": "Sabik", "note": "White star at the healer's knee", "tint": "white" },
+      { "name": "Barnard's Star", "note": "Red dwarf, the fastest-moving star in our sky", "tint": "red" }
+    ]
+  },
+  {
+    "id": "Ori",
+    "epithet": "The Hunter",
+    "story": "In Greek myth, Orion was a mighty hunter placed among the stars by Zeus. He is forever chased by Scorpius, so the two never share the sky: as the scorpion rises, the hunter sets.",
+    "funFact": "Betelgeuse is so large that, if it took the Sun's place, its surface would reach beyond the orbit of Mars.",
+    "keyStars": [
+      { "name": "Betelgeuse", "note": "Red supergiant on the hunter's shoulder", "tint": "orange" },
+      { "name": "Rigel", "note": "Blue-white supergiant at his foot", "tint": "blue" },
+      { "name": "Orion's Belt", "note": "Alnitak, Alnilam & Mintaka in a row", "tint": "white" }
+    ]
+  },
+  {
+    "id": "Pav",
+    "epithet": "The Peacock",
+    "story": "Dutch navigators named it in the 1590s after the peacock. In Greek myth, Hera's chariot was drawn by peacocks, their tails set with the hundred eyes of the giant Argus.",
+    "funFact": "Its brightest star was only named Peacock in the 1930s, for a navigation almanac used by pilots.",
+    "keyStars": [
+      { "name": "Peacock", "note": "Blue-white star, the bird's brightest", "tint": "blue" },
+      { "name": "Beta Pavonis", "note": "White star in the peacock's body", "tint": "white" },
+      { "name": "Delta Pavonis", "note": "Sun-like star, only 20 light-years away", "tint": "yellow" }
+    ]
+  },
+  {
+    "id": "Peg",
+    "epithet": "The Winged Horse",
+    "story": "Pegasus sprang from the neck of Medusa when Perseus cut off her head. The hero Bellerophon later tamed him, and together they slew the fire-breathing Chimera.",
+    "funFact": "In 1995 the first planet found orbiting a Sun-like star was discovered here, around 51 Pegasi. It won the Nobel Prize in 2019.",
+    "keyStars": [
+      { "name": "Enif", "note": "Orange supergiant, the horse's nose", "tint": "orange" },
+      { "name": "Scheat", "note": "Red giant, one corner of the Great Square", "tint": "red" },
+      { "name": "Markab", "note": "White star, another corner of the Square", "tint": "white" }
+    ]
+  },
+  {
+    "id": "Per",
+    "epithet": "The Hero",
+    "story": "Perseus cut off the head of Medusa, whose gaze turned people to stone. Flying home, he used it to slay the sea monster and rescue Andromeda.",
+    "funFact": "Algol, the Demon Star, dims for a few hours every 2.9 days as a dimmer companion passes in front of it.",
+    "keyStars": [
+      { "name": "Mirfak", "note": "Yellow-white supergiant, the hero's brightest", "tint": "yellow" },
+      { "name": "Algol", "note": "The Demon Star, Medusa's eye", "tint": "blue" },
+      { "name": "Double Cluster", "note": "Two star clusters side by side", "tint": "blue" }
+    ]
+  },
+  {
+    "id": "Phe",
+    "epithet": "The Phoenix",
+    "story": "Dutch navigators named it in the 1590s after the phoenix, the mythical bird that burns itself at the end of its life and is reborn from its own ashes.",
+    "funFact": "The Phoenix Cluster, far beyond its stars, is a group of galaxies where new stars form at a record pace.",
+    "keyStars": [
+      { "name": "Ankaa", "note": "Orange giant, the phoenix's brightest", "tint": "orange" },
+      { "name": "Beta Phoenicis", "note": "A pair of yellow giants", "tint": "yellow" },
+      { "name": "Zeta Phoenicis", "note": "Two blue stars that eclipse each other", "tint": "blue" }
+    ]
+  },
+  {
+    "id": "Pic",
+    "epithet": "The Painter's Easel",
+    "story": "Lacaille named it in the 1750s after the painter's easel, set up in the southern sky between the Dove and the Swordfish.",
+    "funFact": "Beta Pictoris has a dusty disc seen edge-on, the first ever photographed around another star, with young planets inside.",
+    "keyStars": [
+      { "name": "Alpha Pictoris", "note": "White star, the easel's brightest", "tint": "white" },
+      { "name": "Beta Pictoris", "note": "Young star with a disc and planets", "tint": "white" },
+      { "name": "Kapteyn's Star", "note": "Old red dwarf racing past the Sun", "tint": "red" }
+    ]
+  },
+  {
+    "id": "Psc",
+    "epithet": "The Fishes",
+    "story": "Fleeing the monster Typhon, Aphrodite and her son Eros turned into fish and dived into a river. They tied themselves together with a cord so they would not lose each other.",
+    "funFact": "The Sun stands in Pisces at the March equinox today, the point where it crosses the celestial equator heading north.",
+    "keyStars": [
+      { "name": "Alrescha", "note": "\"The cord\", where the two fish are tied", "tint": "white" },
+      { "name": "Eta Piscium", "note": "Yellow giant, the brightest star here", "tint": "yellow" },
+      { "name": "Van Maanen's Star", "note": "One of the nearest white dwarfs", "tint": "white" }
+    ]
+  },
+  {
+    "id": "PsA",
+    "epithet": "The Southern Fish",
+    "story": "This great fish drinks the water poured by Aquarius. Some say it is the parent of the two fish in Pisces.",
+    "funFact": "Fomalhaut is ringed by a wide belt of dust and debris, photographed by both the Hubble and Webb telescopes.",
+    "keyStars": [
+      { "name": "Fomalhaut", "note": "\"The fish's mouth\", a bright white star", "tint": "white" },
+      { "name": "Epsilon Piscis Austrini", "note": "Blue-white star in the fish's body", "tint": "blue" },
+      { "name": "Lacaille 9352", "note": "One of the nearest red dwarfs", "tint": "red" }
+    ]
+  },
+  {
+    "id": "Pup",
+    "epithet": "The Stern",
+    "story": "Puppis is the stern of the Argo, the ship that carried Jason and the Argonauts to find the Golden Fleece. It was once part of one vast ship-shaped constellation.",
+    "funFact": "Naos is one of the hottest stars the eye can see, about seven times hotter than the Sun's surface.",
+    "keyStars": [
+      { "name": "Naos", "note": "A searing hot blue supergiant", "tint": "blue" },
+      { "name": "Pi Puppis", "note": "Orange supergiant on the deck", "tint": "orange" },
+      { "name": "M46 and M47", "note": "Two star clusters side by side", "tint": "white" }
+    ]
+  },
+  {
+    "id": "Pyx",
+    "epithet": "The Mariner's Compass",
+    "story": "Lacaille named it in the 1750s after the mariner's compass. It sits beside the old ship Argo, though the Greek heroes never had one.",
+    "funFact": "T Pyxidis is a recurrent nova: it has flared up six times since 1890, most recently in 2011.",
+    "keyStars": [
+      { "name": "Alpha Pyxidis", "note": "Blue giant, the compass's brightest", "tint": "blue" },
+      { "name": "Beta Pyxidis", "note": "Yellow giant at the compass's base", "tint": "yellow" },
+      { "name": "T Pyxidis", "note": "A star that keeps flaring up", "tint": "white" }
+    ]
+  },
+  {
+    "id": "Ret",
+    "epithet": "The Reticle",
+    "story": "Lacaille named it in the 1750s after the fine grid of threads in his telescope's eyepiece, which he used to measure star positions.",
+    "funFact": "Zeta Reticuli is a pair of Sun-like stars, 39 light-years away, that the eye can split on a dark night.",
+    "keyStars": [
+      { "name": "Alpha Reticuli", "note": "Yellow giant, the reticle's brightest", "tint": "yellow" },
+      { "name": "Beta Reticuli", "note": "Orange giant at the corner", "tint": "orange" },
+      { "name": "Zeta Reticuli", "note": "A pair of Sun-like stars", "tint": "yellow" }
+    ]
+  },
+  {
+    "id": "Sge",
+    "epithet": "The Arrow",
+    "story": "Some say this is the arrow Heracles shot at the eagle that tormented Prometheus. Others say it is Cupid's arrow, or one of Apollo's.",
+    "funFact": "It is the third-smallest constellation, yet its shape is one of the easiest to recognise.",
+    "keyStars": [
+      { "name": "Gamma Sagittae", "note": "Red giant at the arrowhead", "tint": "red" },
+      { "name": "Sham", "note": "Yellow giant at the arrow's tail", "tint": "yellow" },
+      { "name": "M71", "note": "A loose ball of very old stars", "tint": "white" }
+    ]
+  },
+  {
+    "id": "Sgr",
+    "epithet": "The Archer",
+    "story": "The archer is a centaur aiming his arrow at the heart of the Scorpion. Some say he is Crotus, a satyr who invented archery.",
+    "funFact": "The centre of our galaxy lies in Sagittarius, with a black hole four million times the mass of the Sun, first imaged in 2022.",
+    "keyStars": [
+      { "name": "Kaus Australis", "note": "Blue-white star, the archer's brightest", "tint": "blue" },
+      { "name": "Nunki", "note": "Blue star on the archer's shoulder", "tint": "blue" },
+      { "name": "Ascella", "note": "White star at the archer's armpit", "tint": "white" }
+    ]
+  },
+  {
+    "id": "Sco",
+    "epithet": "The Scorpion",
+    "story": "Sent to stop the boastful hunter Orion, the scorpion stung him and won. The gods placed both in the sky, but on opposite sides, so they are never seen together.",
+    "funFact": "Antares means \"rival of Mars\": its deep red colour looks so much like the planet that the two are easily confused.",
+    "keyStars": [
+      { "name": "Antares", "note": "Red supergiant, the scorpion's heart", "tint": "red" },
+      { "name": "Shaula", "note": "The raised stinger at the end of the tail", "tint": "blue" },
+      { "name": "Sargas", "note": "Bright star in the curve of the tail", "tint": "yellow" }
+    ]
+  },
+  {
+    "id": "Scl",
+    "epithet": "The Sculptor",
+    "story": "Lacaille named it in the 1750s after a sculptor's workshop, one of the many studios and tools he set in the southern sky.",
+    "funFact": "The south pole of the Milky Way lies here, so looking toward Sculptor means looking out of our galaxy's disc.",
+    "keyStars": [
+      { "name": "Alpha Sculptoris", "note": "Blue-white star, the brightest here", "tint": "blue" },
+      { "name": "Beta Sculptoris", "note": "Blue-white star at the workbench", "tint": "blue" },
+      { "name": "Sculptor Galaxy", "note": "A bright, dusty spiral galaxy", "tint": "white" }
+    ]
+  },
+  {
+    "id": "Sct",
+    "epithet": "The Shield",
+    "story": "Hevelius created it in 1684 to honour the shield of the Polish king John III Sobieski, after his victory at Vienna. It is one of the few constellations named after a real person.",
+    "funFact": "The Wild Duck Cluster here has about 3,000 stars, arranged like a flock of ducks in flight.",
+    "keyStars": [
+      { "name": "Alpha Scuti", "note": "Orange giant, the shield's brightest", "tint": "orange" },
+      { "name": "Wild Duck Cluster", "note": "A flock of about 3,000 stars", "tint": "white" },
+      { "name": "UY Scuti", "note": "Red supergiant, among the largest known", "tint": "red" }
+    ]
+  },
+  {
+    "id": "Ser",
+    "epithet": "The Serpent",
+    "story": "The serpent is held by Ophiuchus, the healer, who splits it in two: the head on one side, the tail on the other. It is the only constellation in two pieces.",
+    "funFact": "The Eagle Nebula, in the serpent's tail, holds the Pillars of Creation: towers of gas where stars are being born.",
+    "keyStars": [
+      { "name": "Unukalhai", "note": "Orange giant, the serpent's neck", "tint": "orange" },
+      { "name": "Eagle Nebula", "note": "Home of the Pillars of Creation", "tint": "red" },
+      { "name": "Alya", "note": "A white double star at the tail's tip", "tint": "white" }
+    ]
+  },
+  {
+    "id": "Sex",
+    "epithet": "The Sextant",
+    "story": "Hevelius created it in 1687 in memory of the sextant he had lost when his observatory burned down in 1679.",
+    "funFact": "It is a faint and empty-looking patch of sky, but a telescope reveals the Spindle Galaxy, seen edge-on.",
+    "keyStars": [
+      { "name": "Alpha Sextantis", "note": "White star, the sextant's brightest", "tint": "white" },
+      { "name": "Beta Sextantis", "note": "Blue-white star on the frame", "tint": "blue" },
+      { "name": "Spindle Galaxy", "note": "A galaxy seen edge-on, like a spindle", "tint": "white" }
+    ]
+  },
+  {
+    "id": "Tau",
+    "epithet": "The Bull",
+    "story": "Zeus took the form of a beautiful white bull to win Princess Europa. When she climbed on his back, he swam across the sea with her to Crete.",
+    "funFact": "The Crab Nebula here is what remains of a star that exploded in 1054, seen by Chinese astronomers even in daylight.",
+    "keyStars": [
+      { "name": "Aldebaran", "note": "Orange giant, the bull's fiery eye", "tint": "orange" },
+      { "name": "Elnath", "note": "Blue-white star at the tip of a horn", "tint": "blue" },
+      { "name": "Pleiades", "note": "The Seven Sisters, a cluster of young blue stars", "tint": "blue" }
+    ]
+  },
+  {
+    "id": "Tel",
+    "epithet": "The Telescope",
+    "story": "Lacaille named it in the 1750s after the telescope, the instrument that opened up the heavens. It once stretched into neighbouring constellations before being cut down to size.",
+    "funFact": "RR Telescopii is a slow nova: it brightened in 1944 and has been fading ever since.",
+    "keyStars": [
+      { "name": "Alpha Telescopii", "note": "Blue star, the telescope's brightest", "tint": "blue" },
+      { "name": "Zeta Telescopii", "note": "Orange giant near the eyepiece", "tint": "orange" },
+      { "name": "RR Telescopii", "note": "A nova that is still fading", "tint": "white" }
+    ]
+  },
+  {
+    "id": "Tri",
+    "epithet": "The Triangle",
+    "story": "The Greeks saw these three stars as the triangle-shaped delta of the Nile, or as the island of Sicily with its three corners.",
+    "funFact": "The Triangulum Galaxy, about 3 million light-years away, is one of the most distant things visible to the naked eye on a very dark night.",
+    "keyStars": [
+      { "name": "Beta Trianguli", "note": "White star, the triangle's brightest", "tint": "white" },
+      { "name": "Mothallah", "note": "White star at the triangle's tip", "tint": "white" },
+      { "name": "Triangulum Galaxy", "note": "A spiral galaxy, our near neighbour", "tint": "white" }
+    ]
+  },
+  {
+    "id": "TrA",
+    "epithet": "The Southern Triangle",
+    "story": "Dutch navigators named it in the 1590s, a southern partner for the ancient Triangle. Its three bright stars make it far easier to spot.",
+    "funFact": "Its brightest star, Atria, is easy to find: look just past Alpha Centauri and the Pointers.",
+    "keyStars": [
+      { "name": "Atria", "note": "Orange giant, the triangle's brightest", "tint": "orange" },
+      { "name": "Beta Trianguli Australis", "note": "White star at one corner", "tint": "white" },
+      { "name": "Gamma Trianguli Australis", "note": "White star at the third corner", "tint": "white" }
+    ]
+  },
+  {
+    "id": "Tuc",
+    "epithet": "The Toucan",
+    "story": "Dutch navigators named it in the 1590s after the toucan, the big-billed bird of the American tropics. The Small Magellanic Cloud floats beside it.",
+    "funFact": "47 Tucanae looks like a fuzzy star, but it is a ball of millions of stars, the second-brightest of its kind.",
+    "keyStars": [
+      { "name": "Alpha Tucanae", "note": "Orange giant, the toucan's brightest", "tint": "orange" },
+      { "name": "47 Tucanae", "note": "A ball of millions of stars", "tint": "white" },
+      { "name": "Small Magellanic Cloud", "note": "A small galaxy orbiting our own", "tint": "white" }
+    ]
+  },
+  {
+    "id": "UMa",
+    "epithet": "The Great Bear",
+    "story": "Zeus fell in love with the nymph Callisto, and jealous Hera turned her into a bear. To keep her safe, Zeus lifted her into the sky, where she circles the pole and never sinks below the northern horizon.",
+    "funFact": "Its seven brightest stars form the Big Dipper. Follow the two stars at the end of the bowl and they point straight to Polaris, the North Star.",
+    "keyStars": [
+      { "name": "Dubhe", "note": "Orange giant, one of the two pointers", "tint": "orange" },
+      { "name": "Merak", "note": "The other pointer, at the bottom of the bowl", "tint": "white" },
+      { "name": "Mizar & Alcor", "note": "A close pair once used as an eyesight test", "tint": "white" }
+    ]
+  },
+  {
+    "id": "UMi",
+    "epithet": "The Little Bear",
+    "story": "Some say this is one of the nymphs who hid baby Zeus from his father Cronus. Zeus later honoured her with a place in the sky, near the Great Bear.",
+    "funFact": "Polaris lies less than a degree from the north celestial pole, so it barely moves while every other star circles around it.",
+    "keyStars": [
+      { "name": "Polaris", "note": "The North Star, at the tip of the tail", "tint": "yellow" },
+      { "name": "Kochab", "note": "Orange giant, one of the Guardians of the Pole", "tint": "orange" },
+      { "name": "Pherkad", "note": "White star, the other Guardian", "tint": "white" }
+    ]
+  },
+  {
+    "id": "Vel",
+    "epithet": "The Sails",
+    "story": "Vela is the sails of the Argo, the ship of Jason and the Argonauts. It was once part of one vast ship that Lacaille divided into three.",
+    "funFact": "The Vela Pulsar, left by a supernova about 11,000 years ago, spins around 11 times every second.",
+    "keyStars": [
+      { "name": "Regor", "note": "Hot blue star, the sails' brightest", "tint": "blue" },
+      { "name": "Delta Velorum", "note": "White star, part of the False Cross", "tint": "white" },
+      { "name": "Suhail", "note": "Orange supergiant at the mast", "tint": "orange" }
+    ]
+  },
+  {
+    "id": "Vir",
+    "epithet": "The Maiden",
+    "story": "Virgo is often Astraea, goddess of justice, the last of the gods to leave Earth when people turned to war. Others see Demeter, goddess of the harvest, holding an ear of wheat.",
+    "funFact": "The first image ever taken of a black hole, in 2019, was of the giant galaxy M87 in Virgo.",
+    "keyStars": [
+      { "name": "Spica", "note": "\"The ear of wheat\", a blue-white star", "tint": "blue" },
+      { "name": "Porrima", "note": "A pair of white stars", "tint": "white" },
+      { "name": "Vindemiatrix", "note": "\"The grape harvester\", a yellow giant", "tint": "yellow" }
+    ]
+  },
+  {
+    "id": "Vol",
+    "epithet": "The Flying Fish",
+    "story": "Dutch navigators named it in the 1590s after the flying fish they saw gliding beside their ships. In the sky it leaps away from the hungry Swordfish.",
+    "funFact": "Real flying fish can glide for more than 200 metres, using their fins as wings.",
+    "keyStars": [
+      { "name": "Beta Volantis", "note": "Orange giant, the fish's brightest", "tint": "orange" },
+      { "name": "Gamma Volantis", "note": "A gold-and-white double star", "tint": "yellow" },
+      { "name": "Alpha Volantis", "note": "White star in the fish's tail", "tint": "white" }
+    ]
+  },
+  {
+    "id": "Vul",
+    "epithet": "The Little Fox",
+    "story": "Hevelius created it in 1687, picturing a little fox carrying a goose in its jaws. It runs along the Milky Way, just below the Swan.",
+    "funFact": "The first pulsar was found here in 1967 by Jocelyn Bell Burnell: a dead star sending out radio pulses like a clock.",
+    "keyStars": [
+      { "name": "Anser", "note": "\"The goose\", a red giant", "tint": "red" },
+      { "name": "Dumbbell Nebula", "note": "A dying star's glowing shell", "tint": "blue" },
+      { "name": "Coathanger", "note": "A cluster shaped like a coat hanger", "tint": "white" }
+    ]
+  }
+]

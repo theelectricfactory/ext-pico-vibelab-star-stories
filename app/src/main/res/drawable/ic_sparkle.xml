@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The sparkle icon. White, so it can be tinted. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:height="32dp"
+    android:viewportWidth="32"
+    android:viewportHeight="32">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M16,2.66667C17.0667,10.6667 21.3333,14.9333 29.3333,16C21.3333,17.0667 17.0667,21.3333 16,29.3333C14.9333,21.3333 10.6667,17.0667 2.66667,16C10.6667,14.9333 14.9333,10.6667 16,2.66667Z" />
+</vector>

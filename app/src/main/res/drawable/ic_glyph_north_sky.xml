@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The sky option card's glyph: the northern sky. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="132dp"
+    android:height="88dp"
+    android:viewportWidth="132"
+    android:viewportHeight="88">
+    <path
+        android:pathData="M8.8 28.6L30.8 24.2L50.6 33L68.2 41.8M68.2 41.8L114.4 44L107.8 70.4L72.6 66L68.2 41.8Z"
+        android:strokeWidth="1.32"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeAlpha="0.5500"
+        android:strokeLineCap="butt"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="1.00"
+        android:pathData="M8.8 31.9C10.6225 31.9 12.1 30.4225 12.1 28.6C12.1 26.7775 10.6225 25.3 8.8 25.3C6.97746 25.3 5.5 26.7775 5.5 28.6C5.5 30.4225 6.97746 31.9 8.8 31.9Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="1.00"
+        android:pathData="M30.8 28.05C32.9263 28.05 34.65 26.3263 34.65 24.2C34.65 22.0737 32.9263 20.35 30.8 20.35C28.6737 20.35 26.95 22.0737 26.95 24.2C26.95 26.3263 28.6737 28.05 30.8 28.05Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="1.00"
+        android:pathData="M50.6 36.3C52.4225 36.3 53.9 34.8225 53.9 33C53.9 31.1775 52.4225 29.7 50.6 29.7C48.7775 29.7 47.3 31.1775 47.3 33C47.3 34.8225 48.7775 36.3 50.6 36.3Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="1.00"
+        android:pathData="M68.2 45.65C70.3263 45.65 72.05 43.9263 72.05 41.8C72.05 39.6737 70.3263 37.95 68.2 37.95C66.0737 37.95 64.35 39.6737 64.35 41.8C64.35 43.9263 66.0737 45.65 68.2 45.65Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="1.00"
+        android:pathData="M114.4 48.95C117.134 48.95 119.35 46.7338 119.35 44C119.35 41.2662 117.134 39.05 114.4 39.05C111.666 39.05 109.45 41.2662 109.45 44C109.45 46.7338 111.666 48.95 114.4 48.95Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="1.00"
+        android:pathData="M107.8 74.8C110.23 74.8 112.2 72.8301 112.2 70.4C112.2 67.9699 110.23 66 107.8 66C105.37 66 103.4 67.9699 103.4 70.4C103.4 72.8301 105.37 74.8 107.8 74.8Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="1.00"
+        android:pathData="M72.6 69.85C74.7263 69.85 76.45 68.1263 76.45 66C76.45 63.8737 74.7263 62.15 72.6 62.15C70.4737 62.15 68.75 63.8737 68.75 66C68.75 68.1263 70.4737 69.85 72.6 69.85Z" />
+</vector>

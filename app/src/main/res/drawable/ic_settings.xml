@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A plain eight-tooth gear for the Settings button; drawn by script, tinted by its Icon. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M9.181,4.942 L9.974,2.003 L14.026,2.003 L14.819,4.942 L14.997,5.016 L17.636,3.498 L20.502,6.364 L18.984,9.003 L19.058,9.181 L21.997,9.974 L21.997,14.026 L19.058,14.819 L18.984,14.997 L20.502,17.636 L17.636,20.502 L14.997,18.984 L14.819,19.058 L14.026,21.997 L9.974,21.997 L9.181,19.058 L9.003,18.984 L6.364,20.502 L3.498,17.636 L5.016,14.997 L4.942,14.819 L2.003,14.026 L2.003,9.974 L4.942,9.181 L5.016,9.003 L3.498,6.364 L6.364,3.498 L9.003,5.016 Z M15.300,12 A3.3,3.3 0 1,0 8.700,12 A3.3,3.3 0 1,0 15.300,12 Z" />
+</vector>

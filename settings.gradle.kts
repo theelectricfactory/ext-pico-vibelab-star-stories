@@ -31,4 +31,3 @@ dependencyResolutionManagement {
 
 rootProject.name = "starstories"
 include(":app")
-include(":editor-asset")

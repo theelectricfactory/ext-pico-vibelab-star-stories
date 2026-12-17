@@ -1,0 +1,1253 @@
+{
+  "activeScenePath": "Sources/Scenes/StarSky.usda",
+  "detail": "full",
+  "scenes": [
+    {
+      "bundlePath": "Sources/Scenes/StarSky.usda",
+      "container": {
+        "appContainer": "Stage",
+        "bounded": false,
+        "contentHost": null,
+        "coordinateSystem": "right-handed, meters",
+        "editorType": "Stage",
+        "isDefault": false,
+        "showUISample": false,
+        "sizeDp": null,
+        "sizeMeters": null,
+        "source": "editor-viewport-container-settings",
+        "spaceRequirement": "FullSpace",
+        "unit": "DevicePoint",
+        "usageHint": "Use Stage for immersive unbounded 3D content."
+      },
+      "entities": [
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:starsky:Root/SkyPivot",
+          "name": "SkyPivot",
+          "parentPath": "Root",
+          "path": "Root/SkyPivot",
+          "protocolEntityId": "entity_119699286840574013",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:starsky:Root/SkyPivot/Sky",
+          "name": "Sky",
+          "parentPath": "Root/SkyPivot",
+          "path": "Root/SkyPivot/Sky",
+          "protocolEntityId": "entity_119699286840574014",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              -0.7071067094802856,
+              0,
+              0,
+              0.7071068286895752
+            ],
+            "scale": [
+              25,
+              25,
+              25
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:starsky:Root/SkyPivot/Sky/Sky",
+          "name": "Sky",
+          "parentPath": "Root/SkyPivot/Sky",
+          "path": "Root/SkyPivot/Sky/Sky",
+          "protocolEntityId": "entity_119699286840574015",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:starsky:Root/SkyPivot/Sky/Sky/Sky",
+          "name": "Sky",
+          "parentPath": "Root/SkyPivot/Sky/Sky",
+          "path": "Root/SkyPivot/Sky/Sky/Sky",
+          "protocolEntityId": "entity_119699286840574016",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:starsky:Root/SkyPivot/Sky/_materials",
+          "name": "_materials",
+          "parentPath": "Root/SkyPivot/Sky",
+          "path": "Root/SkyPivot/Sky/_materials",
+          "protocolEntityId": "entity_119699286840574017",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:starsky:Root/SkyPivot/Sky/_materials/SkyMaterial",
+          "name": "SkyMaterial",
+          "parentPath": "Root/SkyPivot/Sky/_materials",
+          "path": "Root/SkyPivot/Sky/_materials/SkyMaterial",
+          "protocolEntityId": "entity_119699286840574018",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:starsky:Root/Platform",
+          "name": "Platform",
+          "parentPath": "Root",
+          "path": "Root/Platform",
+          "protocolEntityId": "entity_119699286840574019",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              25,
+              25,
+              25
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:starsky:Root/Platform/DefaultMaterial",
+          "name": "DefaultMaterial",
+          "parentPath": "Root/Platform",
+          "path": "Root/Platform/DefaultMaterial",
+          "protocolEntityId": "entity_119699286840574020",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:starsky:Root/SkyTwinkle",
+          "name": "SkyTwinkle",
+          "parentPath": "Root",
+          "path": "Root/SkyTwinkle",
+          "protocolEntityId": "entity_119699286840574021",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:starsky:Root/SkyTwinkle/SkyPivot",
+          "name": "SkyPivot",
+          "parentPath": "Root/SkyTwinkle",
+          "path": "Root/SkyTwinkle/SkyPivot",
+          "protocolEntityId": "entity_119699286840574022",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:starsky:Root/SkyTwinkle/SkyPivot/Sky",
+          "name": "Sky",
+          "parentPath": "Root/SkyTwinkle/SkyPivot",
+          "path": "Root/SkyTwinkle/SkyPivot/Sky",
+          "protocolEntityId": "entity_119699286840574023",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:starsky:Root/SkyTwinkle/SkyPivot/Sky/_materials",
+          "name": "_materials",
+          "parentPath": "Root/SkyTwinkle/SkyPivot/Sky",
+          "path": "Root/SkyTwinkle/SkyPivot/Sky/_materials",
+          "protocolEntityId": "entity_119699286840574024",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:starsky:Root/SkyTwinkle/SkyPivot/Sky/_materials/SkyMaterial",
+          "name": "SkyMaterial",
+          "parentPath": "Root/SkyTwinkle/SkyPivot/Sky/_materials",
+          "path": "Root/SkyTwinkle/SkyPivot/Sky/_materials/SkyMaterial",
+          "protocolEntityId": "entity_119699286840574025",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:starsky:Root/GuideFX",
+          "name": "GuideFX",
+          "parentPath": "Root",
+          "path": "Root/GuideFX",
+          "protocolEntityId": "entity_119699286840574026",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:starsky:Root/GuideFX/GuideAuroraHead",
+          "name": "GuideAuroraHead",
+          "parentPath": "Root/GuideFX",
+          "path": "Root/GuideFX/GuideAuroraHead",
+          "protocolEntityId": "entity_119699286840574027",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              1.7999999523162842,
+              -3
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              3,
+              3,
+              0.10000000149011612
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:starsky:Root/GuideFX/GuideAuroraHead/DefaultMaterial",
+          "name": "DefaultMaterial",
+          "parentPath": "Root/GuideFX/GuideAuroraHead",
+          "path": "Root/GuideFX/GuideAuroraHead/DefaultMaterial",
+          "protocolEntityId": "entity_119699286840574028",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:starsky:Root/GuideFX/GuideAuroraTrail",
+          "name": "GuideAuroraTrail",
+          "parentPath": "Root/GuideFX",
+          "path": "Root/GuideFX/GuideAuroraTrail",
+          "protocolEntityId": "entity_119699286840574029",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              1.2000000476837158,
+              -3
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              8,
+              1.5,
+              0.10000000149011612
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:starsky:Root/GuideFX/GuideAuroraTrail/DefaultMaterial",
+          "name": "DefaultMaterial",
+          "parentPath": "Root/GuideFX/GuideAuroraTrail",
+          "path": "Root/GuideFX/GuideAuroraTrail/DefaultMaterial",
+          "protocolEntityId": "entity_119699286840574030",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:starsky:Root/KeyStarFX",
+          "name": "KeyStarFX",
+          "parentPath": "Root",
+          "path": "Root/KeyStarFX",
+          "protocolEntityId": "entity_119699286840574031",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:starsky:Root/KeyStarFX/KeyStarFlare",
+          "name": "KeyStarFlare",
+          "parentPath": "Root/KeyStarFX",
+          "path": "Root/KeyStarFX/KeyStarFlare",
+          "protocolEntityId": "entity_119699286840574032",
+          "resources": {},
+          "transform": {
+            "position": [
+              3.5,
+              1.7999999523162842,
+              -3
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              3,
+              3,
+              0.10000000149011612
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:starsky:Root/KeyStarFX/KeyStarFlare/DefaultMaterial",
+          "name": "DefaultMaterial",
+          "parentPath": "Root/KeyStarFX/KeyStarFlare",
+          "path": "Root/KeyStarFX/KeyStarFlare/DefaultMaterial",
+          "protocolEntityId": "entity_119699286840574033",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        }
+      ],
+      "entityCount": 21,
+      "guid": "84163982-470e-4c0f-a2ce-eff5f1580a60",
+      "hierarchy": [
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": true,
+                  "children": [
+                    {
+                      "active": true,
+                      "children": [],
+                      "entityId": "scene:starsky:Root/SkyPivot/Sky/Sky/Sky",
+                      "name": "Sky",
+                      "path": "Root/SkyPivot/Sky/Sky/Sky",
+                      "protocolEntityId": "entity_119699286840574016",
+                      "transform": {
+                        "position": [
+                          0,
+                          0,
+                          0
+                        ],
+                        "rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          1,
+                          1
+                        ]
+                      },
+                      "type": "Entity"
+                    }
+                  ],
+                  "entityId": "scene:starsky:Root/SkyPivot/Sky/Sky",
+                  "name": "Sky",
+                  "path": "Root/SkyPivot/Sky/Sky",
+                  "protocolEntityId": "entity_119699286840574015",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [
+                    {
+                      "active": true,
+                      "children": [],
+                      "entityId": "scene:starsky:Root/SkyPivot/Sky/_materials/SkyMaterial",
+                      "name": "SkyMaterial",
+                      "path": "Root/SkyPivot/Sky/_materials/SkyMaterial",
+                      "protocolEntityId": "entity_119699286840574018",
+                      "transform": {
+                        "position": [
+                          0,
+                          0,
+                          0
+                        ],
+                        "rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          1,
+                          1
+                        ]
+                      },
+                      "type": "Entity"
+                    }
+                  ],
+                  "entityId": "scene:starsky:Root/SkyPivot/Sky/_materials",
+                  "name": "_materials",
+                  "path": "Root/SkyPivot/Sky/_materials",
+                  "protocolEntityId": "entity_119699286840574017",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:starsky:Root/SkyPivot/Sky",
+              "name": "Sky",
+              "path": "Root/SkyPivot/Sky",
+              "protocolEntityId": "entity_119699286840574014",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  -0.7071067094802856,
+                  0,
+                  0,
+                  0.7071068286895752
+                ],
+                "scale": [
+                  25,
+                  25,
+                  25
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:starsky:Root/SkyPivot",
+          "name": "SkyPivot",
+          "path": "Root/SkyPivot",
+          "protocolEntityId": "entity_119699286840574013",
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [],
+              "entityId": "scene:starsky:Root/Platform/DefaultMaterial",
+              "name": "DefaultMaterial",
+              "path": "Root/Platform/DefaultMaterial",
+              "protocolEntityId": "entity_119699286840574020",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:starsky:Root/Platform",
+          "name": "Platform",
+          "path": "Root/Platform",
+          "protocolEntityId": "entity_119699286840574019",
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              25,
+              25,
+              25
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": true,
+                  "children": [
+                    {
+                      "active": true,
+                      "children": [
+                        {
+                          "active": true,
+                          "children": [],
+                          "entityId": "scene:starsky:Root/SkyTwinkle/SkyPivot/Sky/_materials/SkyMaterial",
+                          "name": "SkyMaterial",
+                          "path": "Root/SkyTwinkle/SkyPivot/Sky/_materials/SkyMaterial",
+                          "protocolEntityId": "entity_119699286840574025",
+                          "transform": {
+                            "position": [
+                              0,
+                              0,
+                              0
+                            ],
+                            "rotation": [
+                              0,
+                              0,
+                              0,
+                              1
+                            ],
+                            "scale": [
+                              1,
+                              1,
+                              1
+                            ]
+                          },
+                          "type": "Entity"
+                        }
+                      ],
+                      "entityId": "scene:starsky:Root/SkyTwinkle/SkyPivot/Sky/_materials",
+                      "name": "_materials",
+                      "path": "Root/SkyTwinkle/SkyPivot/Sky/_materials",
+                      "protocolEntityId": "entity_119699286840574024",
+                      "transform": {
+                        "position": [
+                          0,
+                          0,
+                          0
+                        ],
+                        "rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          1,
+                          1
+                        ]
+                      },
+                      "type": "Entity"
+                    }
+                  ],
+                  "entityId": "scene:starsky:Root/SkyTwinkle/SkyPivot/Sky",
+                  "name": "Sky",
+                  "path": "Root/SkyTwinkle/SkyPivot/Sky",
+                  "protocolEntityId": "entity_119699286840574023",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:starsky:Root/SkyTwinkle/SkyPivot",
+              "name": "SkyPivot",
+              "path": "Root/SkyTwinkle/SkyPivot",
+              "protocolEntityId": "entity_119699286840574022",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:starsky:Root/SkyTwinkle",
+          "name": "SkyTwinkle",
+          "path": "Root/SkyTwinkle",
+          "protocolEntityId": "entity_119699286840574021",
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": true,
+                  "children": [],
+                  "entityId": "scene:starsky:Root/GuideFX/GuideAuroraHead/DefaultMaterial",
+                  "name": "DefaultMaterial",
+                  "path": "Root/GuideFX/GuideAuroraHead/DefaultMaterial",
+                  "protocolEntityId": "entity_119699286840574028",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:starsky:Root/GuideFX/GuideAuroraHead",
+              "name": "GuideAuroraHead",
+              "path": "Root/GuideFX/GuideAuroraHead",
+              "protocolEntityId": "entity_119699286840574027",
+              "transform": {
+                "position": [
+                  0,
+                  1.7999999523162842,
+                  -3
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  3,
+                  3,
+                  0.10000000149011612
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": true,
+                  "children": [],
+                  "entityId": "scene:starsky:Root/GuideFX/GuideAuroraTrail/DefaultMaterial",
+                  "name": "DefaultMaterial",
+                  "path": "Root/GuideFX/GuideAuroraTrail/DefaultMaterial",
+                  "protocolEntityId": "entity_119699286840574030",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:starsky:Root/GuideFX/GuideAuroraTrail",
+              "name": "GuideAuroraTrail",
+              "path": "Root/GuideFX/GuideAuroraTrail",
+              "protocolEntityId": "entity_119699286840574029",
+              "transform": {
+                "position": [
+                  0,
+                  1.2000000476837158,
+                  -3
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  8,
+                  1.5,
+                  0.10000000149011612
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:starsky:Root/GuideFX",
+          "name": "GuideFX",
+          "path": "Root/GuideFX",
+          "protocolEntityId": "entity_119699286840574026",
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": true,
+                  "children": [],
+                  "entityId": "scene:starsky:Root/KeyStarFX/KeyStarFlare/DefaultMaterial",
+                  "name": "DefaultMaterial",
+                  "path": "Root/KeyStarFX/KeyStarFlare/DefaultMaterial",
+                  "protocolEntityId": "entity_119699286840574033",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:starsky:Root/KeyStarFX/KeyStarFlare",
+              "name": "KeyStarFlare",
+              "path": "Root/KeyStarFX/KeyStarFlare",
+              "protocolEntityId": "entity_119699286840574032",
+              "transform": {
+                "position": [
+                  3.5,
+                  1.7999999523162842,
+                  -3
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  3,
+                  3,
+                  0.10000000149011612
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:starsky:Root/KeyStarFX",
+          "name": "KeyStarFX",
+          "path": "Root/KeyStarFX",
+          "protocolEntityId": "entity_119699286840574031",
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        }
+      ],
+      "id": "scene:starsky",
+      "name": "StarSky",
+      "rootCount": 5,
+      "sourcePath": "Sources/Scenes/StarSky.usda",
+      "warnings": [],
+      "runtimeSceneKey": "Scenes/StarSky"
+    }
+  ],
+  "schemaVersion": "0.1",
+  "scope": "bundle_scenes",
+  "source": "pack_editor_bundle",
+  "sourceTool": "export_bundle_scene_manifest",
+  "warnings": [],
+  "runtimeSceneRoot": "Sources"
+}
